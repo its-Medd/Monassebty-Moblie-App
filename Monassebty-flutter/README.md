@@ -2,16 +2,23 @@
 
 A mobile-first Flutter implementation of the [Monasebty wedding planning concept](https://www.figma.com/design/2ilz559tOQAAbk9xxnICFB/Monasebty-%E2%80%94-Wedding-Planning-Redesign-Concept?node-id=0-1). Use Explore to search the Casablanca sample catalog, filter venues, view photos, and compare saved venues. My wedding includes a checklist, budget estimates, guest counts, and locally saved quote requests.
 
-## Run
+## Android
 
-From this directory with Flutter 3.50 or later:
+From this directory with Flutter 3.50 or later and the Android SDK installed:
 
 ```sh
 flutter pub get
-flutter run -d chrome
+flutter build apk --debug
 ```
 
-For Android or iOS, use `flutter devices` and pass the device ID to `flutter run -d <device-id>`. Running iOS requires macOS and Xcode.
+The installable APK is at `build/app/outputs/flutter-apk/app-debug.apk`.
+To run the app on a connected Android phone or emulator, use `flutter devices` and pass the device ID to `flutter run -d <device-id>`.
+
+## iOS and web
+
+Running the iOS app requires macOS and Xcode. For a browser preview, run `flutter run -d chrome`.
+
+## Checks
 
 ```sh
 flutter analyze
